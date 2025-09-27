@@ -1,0 +1,4 @@
+repository "Soccer Scripting/Soccer Scripting@20067515408977@cloud"
+  path "/"
+    br "/main"
+    co "/main"
